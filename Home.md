@@ -2,6 +2,6 @@
 
 ## Design resources 
 
-* BAC 2 Development Overview
-* BAC 2 Development Schedule
-* API Specification 
+* [[BAC 2 Development Overview|DevelopmentOverview]]
+* [[BAC 2 Development Schedule|DevelopmentSchedule]]
+* [[API Specification|APISpec]] 
