@@ -6,6 +6,12 @@ Releases are aimed for the following deadlines
 * Beta 2 - 15th October 2017
 * Production - 31st December 2017
 
+Developers:
+* Agastya Bhati (AB)
+* Fouad Husseini (FH)
+* Dave Wright (DW)
+* Stefan Zasada (SZ)
+
 ## Release feature sets
 
 ### Alpha 1
