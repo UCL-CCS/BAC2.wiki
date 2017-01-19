@@ -1,5 +1,7 @@
 # BAC 2.0 API Specification
 
+The core functionality of BAC 2.0 is implemented as a Python 3 package consisting of numerous submodules. The basic module structure is outlined below: 
+
     bac/
       __init__.py
       build/
@@ -15,3 +17,5 @@
       present/
         __init__.py
         ...
+
+The `bac` command line tool calls out to this API to provide its functionality. 
