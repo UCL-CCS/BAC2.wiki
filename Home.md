@@ -14,5 +14,8 @@
 * Functionality should be implemented in a [[modular|APISpec]], object oriented way. 
 * Each class should be saved to its own file, and __init.py__ should be configured such classes can be imported with the module name, e.g.: 
 
+```python
     from classone import ClassOne
     from classtwo import ClassTwo
+```
+
