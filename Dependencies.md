@@ -3,4 +3,4 @@
 * GROMACS?
 * SasMol?
 * PyRosetta or Modeller?
-* Note: Licensing issues?
+  * Note: Licensing issues?
