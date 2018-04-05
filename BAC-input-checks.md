@@ -13,6 +13,7 @@ _Note: May need to have water exception to 1._
 # PDB ESMACS
 
 1. Needs receptor and ligand
+2. Ligand name must match a known topology (or one provided)
 
 _Note: May want to allow separate PDB or mol2 for ligand_
 
