@@ -20,6 +20,8 @@ Example PDB: [1IGY](https://files.rcsb.org/download/1IGY.pdb)
 
 Related to both the last two issues is pre-sequence residues - often numbered -N to -1
 
+### Alternative residue conformations
+
 ### Biological assemblies
 
 These are PDBs where the coordinates provided do not (necessarily) reflect the full system of interest. A transform is provided (in BIOMT records) from which the 'missing' parts of the structure can be created from the provided coordinates.
