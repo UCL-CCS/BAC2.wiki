@@ -1,4 +1,4 @@
-Priority elements in bold
+_Initial development priorities in bold_
 
 # System Preparation (Builder)
 
