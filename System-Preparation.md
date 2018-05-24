@@ -35,7 +35,7 @@ Stretch Goal: Produce a user readable summary of the system state and work that 
      *  Record unexpected gaps if no header is provided
      *  Provide unique residue numbers starting with 1 - to avoid issues with residue insertion (multiple residues with same number) and negative 'pre-sequence' residues.
 3.  Sanitize residues
-  *  Deal with Alt Locs
+  *  Deal with Alt Locs (i.e. multiple residue conformers)
   *  Check if available in forcefield or a provided library
   *  Check protonation
 4.  Match header information with that from coordinates (e.g. check have sequence information to fill gaps)
