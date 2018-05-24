@@ -60,14 +60,14 @@ _Initial development priorities in bold_
 
 *  GROMACS
 
-## Drug docking
+# Drug docking
 
-# Metadata
+# Metadata/Run Tracking
 
 *  System specification (forcefield, sequence etc.)
 *  Extract version of simulation code from logs
 
-# BAC Analyse
+# Analysis
 
 * **MMPBSA**
 * Normal mode
