@@ -22,6 +22,8 @@ Related to both the last two issues is pre-sequence residues - often numbered -N
 
 ### Alternative residue conformations
 
+Details to be filled in.
+
 ### Biological assemblies
 
 These are PDBs where the coordinates provided do not (necessarily) reflect the full system of interest. A transform is provided (in BIOMT records) from which the 'missing' parts of the structure can be created from the provided coordinates.
