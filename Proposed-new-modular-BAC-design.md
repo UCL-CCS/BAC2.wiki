@@ -41,21 +41,24 @@ _Initial development priorities in bold_
 #  Generate simulation configuration/run files
 
 ## Vanilla MD
-    *  **NAMD**
-    *  **OpenMM**
-    *  CHARMM
-    *  AMBER
-    *  **GROMACS**
+    
+*  **NAMD**
+*  **OpenMM**
+*  CHARMM
+*  AMBER
+*  **GROMACS**
 
 ## Alchemical
-    *  **NAMD**
-    *  **OpenMM**
-    *  CHARMM
-    *  AMBER
-    *  **GROMACS**
+
+*  **NAMD**
+*  **OpenMM**
+*  CHARMM
+*  AMBER
+*  **GROMACS**
 
 ## MIST
-    *  GROMACS
+
+*  GROMACS
 
 ## Drug docking
 
