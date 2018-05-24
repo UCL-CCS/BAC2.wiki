@@ -23,7 +23,7 @@ We will use existing tools (PyRosetta, Modeller) to fill gaps etc. Eventually we
 Note: Initially assume user will provide topology for ligand or other non-standard residue.
 Eventually we will automate this where possible.
 
-Stretch Goal: Produce a user readable summary of the system state and work that might be needed after step 3.
+Stretch Goal: Produce a user readable summary of the system state and work that might be needed after step 4.
 
 1. Read input coordinates and if available (i.e. from PDB header) information on the 'real system' being modelled
 2. Sanitize subdivisions (chains of a PDB, CHARMM segments)
@@ -38,10 +38,11 @@ Stretch Goal: Produce a user readable summary of the system state and work that 
   *  Deal with Alt Locs
   *  Check if available in forcefield or a provided library
   *  Check protonation
-4.  Create scaffold for parameterization
+4.  Match header information with that from coordinates (e.g. check have sequence information to fill gaps)
+5.  Create scaffold for parameterization
   *  Apply BIOMT
   *  Fill gaps
-5.  System creation and forcefield parameterization
+6.  System creation and forcefield parameterization
   *  Subdivide structure as needed by preparation code (i.e. separate segments for psfgen/CHARMM)
   *  Prepare system environment if necessary (i.e. build membrane)
   *  Run forcefield parameterizer/system builder (i.e. Leap or psfgen)
