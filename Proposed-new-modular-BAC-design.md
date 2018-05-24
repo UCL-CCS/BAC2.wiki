@@ -1,6 +1,6 @@
 Our current plan is that we divide the process of running a simulation into three main steps:
 
-1. Building ([System Preparation](System-Preparation))
+1. Building ([System Preparation](System-Preparation) and [MD engine input generation](Input-Generation))
 2. Execution
 3. Analysis
 
