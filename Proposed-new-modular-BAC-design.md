@@ -7,6 +7,8 @@ Our current plan is that we divide the process of running a simulation into thre
 We are focusing BAC2 on the first and last of these. 
 We however want to store (and where necessary extract) metadata to facilitate further analysis and decentralised storage.
 
+System building has been further broken down into system preparation and the generation of run configuration scripts for different MD engines.
+
 _Initial development priorities in bold_
 
 # System Preparation (Builder)
