@@ -1,3 +1,12 @@
+Our current plan is that we divide the process of running a simulation into three main steps:
+
+1. Building
+2. Execution
+3. Analysis
+
+We are focusing BAC2 on the first and last of these. 
+We however want to store (and where necessary extract) metadata to facilitate further analysis and decentralised storage.
+
 _Initial development priorities in bold_
 
 # System Preparation (Builder)
