@@ -1,15 +1,16 @@
 Releases are aimed for the following deadlines
 
-* [Alpha 1](#alpha-1) - 31st March 2017
-* [Alpha 2](#alpha-2) - 15th July 2017 
-* [Beta 1](#beta-1) - 31st August 2017
-* [Beta 2](#beta-2) - 15th October 2017
-* [Production](#production) - 31st December 2017
+* [Alpha 1](#alpha-1) - 
+* [Alpha 2](#alpha-2) - 
+* [Beta 1](#beta-1) - 
+* [Beta 2](#beta-2) - 
+* [Production](#production) - 
 
 Developers:
 * Agastya Bhati (AB)
 * Fouad Husseini (FH)
 * Dave Wright (DW)
+* Kristof Farkas-Pall (FP)
 * Stefan Zasada (SZ)
 
 ## Release feature sets
@@ -17,21 +18,11 @@ Developers:
 ### Alpha 1
 
 1. Limited version of builder with minimal error checking (DW)
-2. GROMACS job template creation (FH)
-3. Specification of minimal simulation input requirements (DW & AB)
-4. API specification (SZ)
-5. API wrapper around Radical Cybertools (SZ)
-6. API wrapper around AWS submission (SZ)
+2. Vanilla MD scripts produced for NAMD, OpenMM, GROMACS (FP)
 
 ##### Prerequisites and design considerations
 
-Need to chose a library to allow manipulation of PDB data - we will review the approaches taken in sasmol, Omnia PDBfixer and HTMD. (SZ, DW & AB)
-  - Need to consider building complicated environments such as lipid membranes
-  - How will we handle PDBx/mmCIF structures
-
-Specify a templating format to allow the creation of NAMD and GMX input files from editable protocol specifications. (DW, AB & FH)
-
-Update FabSim scripts to handle file reorganization (AB)
+Extensions to ParmEd to allow chain/segment manipulation and header reading
 
 Initial version limited to AMBER forcefield, need to build in flexibility
 
