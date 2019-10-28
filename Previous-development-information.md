@@ -31,7 +31,7 @@ Note: the version of TIES hybrid topology script within helps in a couple of lim
 
 Repository: [github.com/UCL-CCS/BacScratch](https://github.com/UCL-CCS/BacScratch)
 
-## INSPIRE/ OpenMM
+## INSPIRE/OpenMM
 
 For the INSPIRE project we created some OpenMM scripts for ESMACS/MMGBSA style calculations:
 [https://github.com/inspiremd/Model-generation](https://github.com/inspiremd/Model-generation)
